@@ -1,18 +1,31 @@
-# Finance-Learning-Journey# Finance Learning Journey
+# Finance Learning Journey
 
 ## About Me
-I am learning Finance, Quantitative Finance, Data Science, Machine Learning, and AI.
+My name is Pasupuleti Masthan.
 
-## Current Focus
+I am building expertise in:
+
 - CFA
 - CMT
 - FRM
 - CQF
 - MFE
+- Data Science
+- Machine Learning
+- Artificial Intelligence
 
-## Goal
-To build expertise in Finance, Quantitative Finance, and AI-powered investment systems.
+## Mission
+To become a finance and technology professional capable of building investment, risk management, and quantitative finance solutions.
+
+## Learning Roadmap
+- Finance Fundamentals
+- Investment Analysis
+- Technical Analysis
+- Risk Management
+- Quantitative Finance
+- Data Science
+- Machine Learning
+- Artificial Intelligence
 
 ## Projects
 Coming Soon...
-Projects, research notes, and learning resources covering CFA, CMT, FRM, CQF, MFE, Data Science, Machine Learning, and Artificial Intelligence.
